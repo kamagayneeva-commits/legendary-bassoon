@@ -189,11 +189,6 @@
     padding:0 10px 2px;
     min-width:220px;
   }
-  .signature:empty::before{
-    content:"Твоё имя — нажми и подпиши здесь";
-    font-family:"PT Serif", Georgia, serif;
-    font-size:15px;color:#b79a8d;
-  }
   .hint{text-align:center;color:#b79a8d;font-size:13px;margin-top:10px;font-style:italic}
 
   .actions{text-align:center;margin-top:34px}
@@ -431,14 +426,12 @@
 
     <div class="sign">
       <div class="with">С любовью и благодарностью,</div>
-      <span class="signature" id="signature" contenteditable="true" spellcheck="false" aria-label="Здесь можно вписать своё имя"></span>
-      <div class="hint">↑ нажми сюда, чтобы подписать открытку своим именем перед печатью</div>
+      <span class="signature">Семья Давлетшиных</span>
     </div>
   </article>
 
   <div class="actions">
     <button class="btn gold" id="confettiBtn" type="button">🎉 Поздравить!</button>
-    <button class="btn" onclick="window.print()">🖨️ Распечатать открытку</button>
   </div>
 
   <p class="foot">Дорогая тётя Лилия, с юбилеем!<br>Мы тебя очень любим. Будь счастлива — это главное. ❤️</p>

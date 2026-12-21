@@ -214,14 +214,11 @@ if y < 92:
     new_page()
     y = H - 150
 y -= 6
-c.setStrokeColor(GOLD); c.setLineWidth(0.8)
-# подпись: строка справа
-sx = MX + CW - 250
-c.line(sx, y - 26, MX + CW, y - 26)
+# подпись справа
 c.setFillColor(MUTED); c.setFont("Serif", 11.5)
-c.drawString(sx, y - 4, "С любовью и благодарностью,")
-c.setFillColor(MUTED); c.setFont("Serif", 9.5)
-c.drawCentredString(sx + 125, y - 38, "(подпись)")
+c.drawRightString(MX + CW, y - 4, "С любовью и благодарностью,")
+c.setFillColor(WINE); c.setFont("Serif-Bold", 19)
+c.drawRightString(MX + CW, y - 32, "Семья Давлетшиных")
 
 c.showPage()
 c.save()
