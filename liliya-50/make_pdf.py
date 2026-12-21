@@ -218,7 +218,7 @@ y -= 6
 c.setFillColor(MUTED); c.setFont("Serif", 11.5)
 c.drawRightString(MX + CW, y - 4, "С любовью и благодарностью,")
 c.setFillColor(WINE); c.setFont("Serif-Bold", 19)
-c.drawRightString(MX + CW, y - 32, "Семья Давлетшиных")
+c.drawRightString(MX + CW, y - 32, "от семьи Давлетшиных")
 
 c.showPage()
 c.save()
