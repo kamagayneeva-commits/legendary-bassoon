@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Тёте Лиле — 50! С юбилеем!</title>
+<meta name="description" content="Трогательное поздравление с юбилеем 50 лет для дорогой тёти Лилии — с фотографиями и тёплыми пожеланиями.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marck+Script&family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500&family=PT+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --wine:#7d1226;
+    --wine-dark:#5d0d1d;
+    --gold:#c19a49;
+    --gold-light:#e8cf9a;
+    --cream:#fffaf2;
+    --paper:#fffdf8;
+    --ink:#3d2c2e;
+    --muted:#7a6560;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PT Serif", Georgia, "Times New Roman", serif;
+    color:var(--ink);
+    background:
+      radial-gradient(900px 500px at 15% -5%, #fbe9e4 0%, transparent 60%),
+      radial-gradient(900px 600px at 95% 10%, #faecd2 0%, transparent 55%),
+      linear-gradient(180deg,#fdf3e7 0%, #fffaf2 45%, #fdf0ea 100%);
+    min-height:100vh;
+  }
+  .wrap{max-width:920px;margin:0 auto;padding:28px 18px 56px}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;
+    background:var(--paper);
+    border:1px solid #eedbc4;
+    border-radius:28px;
+    box-shadow:0 24px 60px rgba(93,13,29,.14), 0 4px 16px rgba(93,13,29,.08);
+    padding:44px 40px 40px;
+    overflow:hidden;
+    text-align:center;
+  }
+  .hero::before{
+    content:"";
+    position:absolute;inset:10px;
+    border:1px solid var(--gold-light);
+    border-radius:20px;
+    pointer-events:none;
+  }
+  .ornament{color:var(--gold);font-size:22px;letter-spacing:.5em;line-height:1}
+  .eyebrow{
+    margin:14px 0 4px;
+    text-transform:uppercase;
+    letter-spacing:.34em;
+    font-size:13px;
+    color:var(--wine);
+    font-weight:700;
+  }
+  .name-script{
+    font-family:"Marck Script", cursive;
+    font-size:clamp(64px,13vw,108px);
+    line-height:1.05;
+    color:var(--wine);
+    margin:0;
+    font-weight:400;
+  }
+  .fifty{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:92px;height:92px;border-radius:50%;
+    margin:16px auto 6px;
+    background:radial-gradient(circle at 32% 28%, #a91631, var(--wine) 55%, var(--wine-dark));
+    color:#fff;
+    font-family:"Playfair Display", Georgia, serif;
+    font-size:46px;font-weight:800;
+    border:3px solid var(--gold-light);
+    box-shadow:0 10px 24px rgba(125,18,38,.35);
+  }
+  .hero-sub{
+    font-family:"Playfair Display", Georgia, serif;
+    font-style:italic;
+    font-size:clamp(19px,3.4vw,25px);
+    color:var(--ink);
+    margin:10px auto 0;
+    max-width:560px;
+  }
+  .hero-photo{
+    margin:26px auto 4px;
+    width:min(420px,88%);
+    border-radius:210px 210px 18px 18px;
+    overflow:hidden;
+    border:6px solid #fff;
+    outline:1px solid var(--gold-light);
+    box-shadow:0 18px 40px rgba(93,13,29,.20);
+  }
+  .hero-photo img{width:100%;height:auto;display:block}
+  .hero-caption{color:var(--muted);font-style:italic;margin:12px 0 0;font-size:15px}
+
+  /* ---------- Story rows ---------- */
+  h2.section-title{
+    font-family:"Playfair Display", Georgia, serif;
+    text-align:center;
+    color:var(--wine-dark);
+    font-size:clamp(26px,5vw,36px);
+    margin:52px 0 6px;
+  }
+  .section-lead{
+    text-align:center;color:var(--muted);max-width:620px;margin:0 auto 8px;line-height:1.6;font-size:17px;
+  }
+  .row{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:34px;
+    align-items:center;
+    padding:30px 6px;
+  }
+  .row + .row{border-top:1px dashed #e6cfa8}
+  .row .ph{
+    border-radius:18px;overflow:hidden;
+    border:6px solid #fff;
+    outline:1px solid #eedbc4;
+    box-shadow:0 16px 36px rgba(93,13,29,.16);
+    transform:rotate(-1.2deg);
+  }
+  .row:nth-child(even) .ph{transform:rotate(1.2deg)}
+  .row .ph img{width:100%;height:auto;display:block}
+  .row .ph.wide{transform:none}
+  .row h3{
+    font-family:"Playfair Display", Georgia, serif;
+    color:var(--wine);
+    font-size:clamp(21px,3.6vw,27px);
+    margin:0 0 10px;
+  }
+  .row p{line-height:1.75;font-size:17.5px;margin:0;color:#54403d}
+  .row p + p{margin-top:10px}
+  .step{
+    display:inline-block;
+    font-size:12px;letter-spacing:.28em;text-transform:uppercase;
+    color:var(--gold);font-weight:700;margin-bottom:8px;
+  }
+
+  /* ---------- Wishes ---------- */
+  .wishes{
+    display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:26px;
+  }
+  .wish{
+    background:var(--paper);
+    border:1px solid #eedbc4;border-radius:18px;
+    padding:22px 22px 18px;
+    box-shadow:0 10px 24px rgba(93,13,29,.08);
+  }
+  .wish .ico{font-size:26px}
+  .wish h4{
+    font-family:"Playfair Display", Georgia, serif;
+    margin:8px 0 6px;color:var(--wine-dark);font-size:20px;
+  }
+  .wish p{margin:0;line-height:1.65;color:#5b4742;font-size:16px}
+
+  /* ---------- Letter ---------- */
+  .letter{
+    margin-top:44px;
+    background:var(--paper);
+    border:1px solid #eedbc4;
+    border-radius:24px;
+    box-shadow:0 20px 48px rgba(93,13,29,.12);
+    padding:40px 42px 34px;
+    position:relative;
+  }
+  .letter::before{content:"";position:absolute;inset:10px;border:1px solid var(--gold-light);border-radius:17px;pointer-events:none}
+  .letter h2{
+    font-family:"Playfair Display", Georgia, serif;
+    text-align:center;color:var(--wine);margin:4px 0 20px;font-size:clamp(24px,4.6vw,32px);
+  }
+  .letter p{font-size:18px;line-height:1.85;margin:0 0 16px;color:#46332f}
+  .letter p:first-of-type{font-size:19px}
+  .sign{margin-top:26px;text-align:right}
+  .sign .with{font-style:italic;color:var(--muted);font-size:16px}
+  .signature{
+    font-family:"Marck Script", cursive;
+    font-size:clamp(30px,6vw,42px);
+    color:var(--wine);
+    min-height:1.3em;
+    outline:none;
+    border-bottom:1px dashed var(--gold-light);
+    display:inline-block;
+    padding:0 10px 2px;
+    min-width:220px;
+  }
+  .signature:empty::before{
+    content:"Твоё имя — нажми и подпиши здесь";
+    font-family:"PT Serif", Georgia, serif;
+    font-size:15px;color:#b79a8d;
+  }
+  .hint{text-align:center;color:#b79a8d;font-size:13px;margin-top:10px;font-style:italic}
+
+  .actions{text-align:center;margin-top:34px}
+  .btn{
+    font-family:"PT Serif", Georgia, serif;
+    background:var(--wine);color:#fff;border:none;
+    padding:14px 30px;border-radius:999px;font-size:16px;cursor:pointer;
+    box-shadow:0 10px 22px rgba(125,18,38,.30);
+    transition:transform .15s ease, background .15s ease;
+  }
+  .btn:hover{background:var(--wine-dark);transform:translateY(-1px)}
+  .foot{text-align:center;color:var(--muted);font-style:italic;margin-top:22px;font-size:15px;line-height:1.7}
+
+  @media (max-width:640px){
+    .hero{padding:34px 20px 30px}
+    .row{grid-template-columns:1fr;gap:16px;padding:24px 2px}
+    .row .text{order:2}
+    .row .ph{order:1}
+    .wishes{grid-template-columns:1fr}
+    .letter{padding:30px 22px 26px}
+    .sign{text-align:center}
+  }
+
+  /* ===== ANIMATIONS ===== */
+  @keyframes fadeDown{from{opacity:0;transform:translateY(-18px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes pulseGlow{
+    0%,100%{transform:scale(1);box-shadow:0 10px 24px rgba(125,18,38,.35)}
+    50%{transform:scale(1.07);box-shadow:0 10px 34px rgba(193,154,73,.65),0 0 0 8px rgba(232,207,154,.35)}
+  }
+  @keyframes floatY{from{transform:translateY(0)}to{transform:translateY(-8px)}}
+  @keyframes twinkle{0%,100%{opacity:.25;transform:scale(.7) rotate(0deg)}50%{opacity:1;transform:scale(1.25) rotate(25deg)}}
+  @keyframes petalFall{
+    0%{transform:translate3d(0,-6vh,0) rotate(0deg);opacity:0}
+    8%{opacity:.95}
+    25%{transform:translate3d(34px,26vh,0) rotate(110deg)}
+    50%{transform:translate3d(-28px,52vh,0) rotate(210deg)}
+    75%{transform:translate3d(26px,78vh,0) rotate(300deg)}
+    100%{transform:translate3d(-12px,108vh,0) rotate(390deg);opacity:.85}
+  }
+  @keyframes heartRise{
+    0%{opacity:1;transform:translateY(0) scale(.7)}
+    100%{opacity:0;transform:translateY(-110px) scale(1.25)}
+  }
+  @keyframes shimmer{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+  .hero .ornament,.hero .eyebrow{animation:fadeDown .9s ease both}
+  .hero .eyebrow{animation-delay:.12s}
+  .name-script{
+    background:linear-gradient(100deg,#7d1226,#b03a4e,#7d1226,#c19a49,#7d1226);
+    background-size:220% auto;
+    -webkit-background-clip:text;background-clip:text;
+    -webkit-text-fill-color:transparent;color:#7d1226;
+    animation:fadeUp 1s ease .2s both, shimmer 7s linear infinite;
+  }
+  .fifty{position:relative;cursor:pointer;animation:pulseGlow 2.4s ease-in-out infinite;transition:transform .2s ease}
+  .fifty:hover{transform:scale(1.12) rotate(-3deg)}
+  .fifty::before,.fifty::after{content:"✨";position:absolute;font-size:20px;animation:twinkle 1.8s ease-in-out infinite}
+  .fifty::before{top:-14px;left:-14px}
+  .fifty::after{bottom:-12px;right:-14px;animation-delay:.9s}
+  .hero-photo{animation:floatY 5s ease-in-out infinite alternate}
+  .hero-sub{animation:fadeUp 1s ease .45s both}
+  .reveal{opacity:0;transform:translateY(30px);transition:opacity .85s ease,transform .85s ease}
+  .reveal.visible{opacity:1;transform:translateY(0)}
+  .row .ph{transition:transform .5s ease,box-shadow .5s ease;cursor:pointer}
+  .row .ph:hover{transform:rotate(0deg) scale(1.03)!important;box-shadow:0 22px 44px rgba(93,13,29,.22)}
+  .wish{transition:transform .35s ease,box-shadow .35s ease}
+  .wish:hover{transform:translateY(-5px);box-shadow:0 16px 30px rgba(93,13,29,.14)}
+  .petals{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:40}
+  .petal{position:absolute;top:-40px;will-change:transform;animation-name:petalFall;animation-timing-function:linear;animation-iteration-count:infinite;filter:drop-shadow(0 2px 3px rgba(125,18,38,.18))}
+  #confettiCanvas{position:fixed;inset:0;pointer-events:none;z-index:60}
+  .float-heart{position:fixed;z-index:70;pointer-events:none;font-size:26px;animation:heartRise 1.4s ease-out forwards}
+  .btn.gold{background:linear-gradient(120deg,#c19a49,#a9822f);box-shadow:0 10px 22px rgba(169,130,47,.35)}
+  @media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation:none!important;transition:none!important}
+    .reveal{opacity:1;transform:none}
+    .petals,#confettiCanvas{display:none}
+  }
+
+  @media print{
+    body{background:#fff}
+    .actions,.hint,.petals,#confettiCanvas{display:none!important}
+    .wrap{max-width:none;padding:0}
+    .hero,.letter,.wish,.row .ph{box-shadow:none}
+  }
+</style>
+</head>
+<body>
+<div class="petals" id="petals" aria-hidden="true"></div>
+<canvas id="confettiCanvas" aria-hidden="true"></canvas>
+<div class="wrap">
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="ornament">❦ ✿ ❦</div>
+    <p class="eyebrow">С юбилеем, дорогая тётя</p>
+    <h1 class="name-script">Лилия</h1>
+    <div class="fifty">50</div>
+    <p class="hero-sub">Пятьдесят прекрасных лет —<br>и вся жизнь впереди</p>
+
+    <figure class="hero-photo" style="margin-bottom:0">
+      <img src="foto/08-segodnya.jpg" alt="Лилия в красивом красном платье улыбается">
+    </figure>
+    <p class="hero-caption">Та же добрая улыбка — только мудрее и красивее</p>
+  </header>
+
+  <!-- STORY -->
+  <h2 class="section-title">Одна счастливая жизнь</h2>
+  <p class="section-lead">Когда смотришь на эти фотографии подряд, вдруг понимаешь: 50 — это не просто цифра. Это целая жизнь, прожитая с любовью к людям.</p>
+
+  <section class="row">
+    <div class="ph"><img src="foto/01-malyshka-s-kukloy.jpg" alt="Маленькая Лилия с куклой в руках"></div>
+    <div class="text">
+      <span class="step">Сначала было детство</span>
+      <h3>Малышка с куклой</h3>
+      <p>Крошечная девочка с большим бантом крепко прижимает к себе куклу — будто уже тогда ты знала самое главное в жизни: беречь и заботиться о тех, кто рядом.</p>
+    </div>
+  </section>
+
+  <section class="row">
+    <div class="text">
+      <span class="step">Потом — школьные годы</span>
+      <h3>Девочка с огромным бантом</h3>
+      <p>Бант в горошек — почти больше тебя самой — и совершенно серьёзный, внимательный взгляд. Такой взгляд, что сразу понятно: человек растёт надёжный и по-настоящему добрый.</p>
+    </div>
+    <div class="ph"><img src="foto/02-devochka-s-bantom.jpg" alt="Девочка Лилия с большим бантом в горошек"></div>
+  </section>
+
+  <section class="row">
+    <div class="ph"><img src="foto/03-yunost.jpg" alt="Юная Лилия с гладко убранными волосами и белым воротничком"></div>
+    <div class="text">
+      <span class="step">Дальше — юность</span>
+      <h3>Спокойная улыбка и вся жизнь впереди</h3>
+      <p>Юная, собранная, с лёгкой доброй улыбкой. Впереди — учёба, мечты, первые дороги. И уже тогда в тебе чувствуется то спокойствие, с которым ты будешь поддерживать близких всю жизнь.</p>
+    </div>
+  </section>
+
+  <section class="row">
+    <div class="text">
+      <span class="step">Потом была свадьба</span>
+      <h3>Самая красивая невеста</h3>
+      <p>Белое кружевное платье, букет белых роз и рука любимого человека — твоя рука в его руке. Всё как в сказке, только по-настоящему. И именно так, рука в руке, вы и пошли дальше — по жизни.</p>
+    </div>
+    <div class="ph"><img src="foto/04-svadba.jpg" alt="Лилия — невеста в белом платье рядом с женихом"></div>
+  </section>
+
+  <section class="row">
+    <div class="ph wide"><img src="foto/05-bolshaya-semya.jpg" alt="Большая семья рядом: родные плечом к плечу, дети на руках"></div>
+    <div class="text">
+      <span class="step">Рядом всегда родные</span>
+      <h3>Большая семья — большое тепло</h3>
+      <p>А потом — вся семья в одном кадре: родные плечом к плечу, малыши на руках, и ты — в самом центре этого тепла. Потому что дом — это не стены. Дом — это ты.</p>
+      <p>Именно создавать такой дом, где каждому хорошо, ты и умеешь всю жизнь.</p>
+    </div>
+  </section>
+
+  <section class="row">
+    <div class="text">
+      <span class="step">Взрослая жизнь</span>
+      <h3>Цветы и близкие люди</h3>
+      <p>Годы идут, а рядом с тобой всегда те, кто дорог, — и столько же цветов, сколько любви ты отдаёшь людям. Потому что дарить тепло — это про тебя, с самого детства и до сегодняшнего дня.</p>
+    </div>
+    <div class="ph wide"><img src="foto/06-s-tsvetami.jpg" alt="Лилия с длинными тёмными волосами рядом с близким человеком и букетами цветов"></div>
+  </section>
+
+  <section class="row">
+    <div class="ph wide"><img src="foto/07-s-blizkimi.jpg" alt="Лилия в розовом костюме с большим бантом на плече в кругу близких людей"></div>
+    <div class="text">
+      <span class="step">И снова — огромный бант</span>
+      <h3>Бант из детства снова с тобой</h3>
+      <p>На этом совсем недавнем фото ты — в нежном розовом костюме, с огромным бантом на плече, в окружении близких. Тот самый бант из детства вернулся! Только теперь ты носишь его так, как умеют только взрослые женщины: смело, красиво и с улыбкой.</p>
+      <p>Некоторые вещи просто созданы для тебя — с самого детства и на всю жизнь.</p>
+    </div>
+  </section>
+
+  <section class="row">
+    <div class="ph"><img src="foto/08-segodnya.jpg" alt="Лилия сегодня в красном платье"></div>
+    <div class="text">
+      <span class="step">Сегодня — 50</span>
+      <h3>Женщина, в которой всё сошлось</h3>
+      <p>Элегантное красное платье, та же улыбка, тот же взгляд. Только к ним прибавились мудрость и тихая сила — то самое чувство дома, которое появляется везде, где ты.</p>
+      <p>Ты прекрасна во все времена — и в этом весь секрет.</p>
+    </div>
+  </section>
+
+  <!-- WISHES -->
+  <h2 class="section-title">Чего мы тебе желаем</h2>
+  <p class="section-lead">Самое простое и самое главное — от всего сердца.</p>
+  <div class="wishes">
+    <div class="wish">
+      <div class="ico">🌿</div>
+      <h4>Крепкого здоровья</h4>
+      <p>Надёжного, на долгие-долгие годы — чтобы хватило сил на всё, что задумано, и ещё на многое сверх того.</p>
+    </div>
+    <div class="wish">
+      <div class="ico">🕊️</div>
+      <h4>Спокойных и светлых дней</h4>
+      <p>Пусть меньше будет поводов волноваться и больше — тихо радоваться. Пусть в доме будет мир, а на душе — покой.</p>
+    </div>
+    <div class="wish">
+      <div class="ico">🌹</div>
+      <h4>Цветов не только по праздникам</h4>
+      <p>Пусть их дарят просто так, в обычный день, — потому что ты этого заслуживаешь. И пусть каждый букет напоминает: ты очень любима.</p>
+    </div>
+    <div class="wish">
+      <div class="ico">❤️</div>
+      <h4>Близких — всегда рядом</h4>
+      <p>Пусть семья собирается за одним столом как можно чаще, звучит смех, и каждый знает: мы рядом, мы с тобой, мы тебя любим.</p>
+    </div>
+  </div>
+
+  <!-- LETTER -->
+  <article class="letter">
+    <div class="ornament" style="text-align:center;display:block">❦</div>
+    <h2>Дорогая наша тётя Лилия!</h2>
+
+    <p>Сегодня тебе — 50. И когда смотришь на твои фотографии, вдруг понимаешь: это не просто красивая цифра. Это целая жизнь — длинная, тёплая и по-настоящему счастливая, потому что прожита она с любовью к людям.</p>
+
+    <p>Сначала была малышка, которая крепко прижимает к себе куклу, — будто уже тогда ты знала главное: заботиться о тех, кто рядом. Потом — девочка с огромным бантом в горошек, почти больше её самой, и совершенно серьёзным, внимательным взглядом. Потом — юная девушка с гладко убранными волосами и спокойной, доброй улыбкой. Потом — самая красивая невеста в белом кружевном платье, которая держит за руку любимого человека. А потом — большая семья рядом: родные плечом к плечу, дети на руках и ты — в самом центре этого тепла.</p>
+
+    <p>А сегодня — элегантная женщина в красивом красном платье. И на совсем недавнем фото — ты в розовом костюме с огромным бантом на плече, в кругу близких людей. Представляешь? Тот самый огромный бант из детства снова с тобой — только теперь ты его носишь так, как умеют только взрослые женщины: смело, красиво и с улыбкой.</p>
+
+    <p>И знаешь, что удивительно? За все эти годы ты почти не изменилась. Тот же взгляд. Та же улыбка. Только к ним прибавились мудрость, тепло и та тихая сила, с которой ты столько лет держишь рядом с собой всю семью.</p>
+
+    <p>Для нас ты всегда была больше, чем тётя. Ты — как вторая мама. Та, к кому можно прийти и с радостью, и с бедой. Кто выслушает, поддержит, согреет и поймёт без лишних слов. Рядом с тобой спокойно и уютно — как дома. И это, наверное, самый большой твой дар — умение делать дом там, где ты есть.</p>
+
+    <p>Спасибо тебе за всё: за заботу и терпение, за советы, за праздники, за тепло твоих рук и твоего сердца. За то, что в нашей жизни есть ты.</p>
+
+    <p>Пятьдесят — это не возраст. Это богатство: богатство прожитых лет, добрых дел, близких людей и той любви, которую ты отдаёшь другим и которая обязательно к тебе возвращается.</p>
+
+    <p>От всей души желаем тебе здоровья — крепкого и надёжного. Пусть близкие будут рядом, пусть в доме звучит смех, пусть цветы дарят не только по праздникам, а просто так. Пусть будет время и для радости, и для отдыха, и для тебя самой — не только для всех остальных. Пусть впереди будет много светлых, спокойных и счастливых лет.</p>
+
+    <p>Оставайся такой же — родной, любимой, незаменимой. Мы тебя очень любим и бесконечно благодарны судьбе за то, что ты у нас есть.</p>
+
+    <p><strong>С юбилеем, дорогая тётя Лилия! С твоими прекрасными пятьюдесятью!</strong></p>
+
+    <div class="sign">
+      <div class="with">С любовью и благодарностью,</div>
+      <span class="signature" id="signature" contenteditable="true" spellcheck="false" aria-label="Здесь можно вписать своё имя"></span>
+      <div class="hint">↑ нажми сюда, чтобы подписать открытку своим именем перед печатью</div>
+    </div>
+  </article>
+
+  <div class="actions">
+    <button class="btn gold" id="confettiBtn" type="button">🎉 Поздравить!</button>
+    <button class="btn" onclick="window.print()">🖨️ Распечатать открытку</button>
+  </div>
+
+  <p class="foot">Дорогая тётя Лилия, с юбилеем!<br>Мы тебя очень любим. Будь счастлива — это главное. ❤️</p>
+
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* --- Falling petals / flowers / hearts in the background --- */
+  if (!reduced) {
+    var box = document.getElementById("petals");
+    var glyphs = ["🌸","🌷","🌺","❤️","✨","💮"];
+    for (var i = 0; i < 22; i++) {
+      var s = document.createElement("span");
+      s.className = "petal";
+      s.textContent = glyphs[Math.floor(Math.random() * glyphs.length)];
+      s.style.left = (Math.random() * 100) + "vw";
+      s.style.fontSize = (14 + Math.random() * 20) + "px";
+      s.style.animationDuration = (9 + Math.random() * 10) + "s";
+      s.style.animationDelay = (-Math.random() * 18) + "s";
+      s.style.opacity = (0.55 + Math.random() * 0.45);
+      box.appendChild(s);
+    }
+  }
+
+  /* --- Reveal photos and blocks when they scroll into view --- */
+  var revealEls = document.querySelectorAll(".row, .wish, .letter, .section-title, .section-lead");
+  revealEls.forEach(function(el){ el.classList.add("reveal"); });
+  if ("IntersectionObserver" in window && !reduced) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting) { en.target.classList.add("visible"); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.12 });
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add("visible"); });
+  }
+
+  /* --- Confetti burst (own tiny canvas engine, no libraries) --- */
+  var canvas = document.getElementById("confettiCanvas");
+  var ctx = canvas.getContext("2d");
+  var parts = [], rafId = null;
+  function resize(){ canvas.width = window.innerWidth; canvas.height = window.innerHeight; }
+  resize(); window.addEventListener("resize", resize);
+  var COLORS = ["#7d1226", "#b03a4e", "#c19a49", "#e8cf9a", "#f2a7bb", "#ffffff"];
+  function burst(x, y, count){
+    if (reduced) return;
+    for (var i = 0; i < (count || 130); i++) {
+      var a = Math.random() * Math.PI * 2, v = 4 + Math.random() * 10;
+      parts.push({
+        x: x, y: y,
+        vx: Math.cos(a) * v, vy: Math.sin(a) * v - 5,
+        g: 0.22 + Math.random() * 0.12,
+        size: 5 + Math.random() * 7,
+        color: COLORS[Math.floor(Math.random() * COLORS.length)],
+        rot: Math.random() * Math.PI, vr: (Math.random() - 0.5) * 0.3,
+        shape: Math.random() < 0.3 ? "heart" : "rect",
+        life: 1
+      });
+    }
+    if (!rafId) tick();
+  }
+  function tick(){
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    parts = parts.filter(function(pt){ return pt.life > 0 && pt.y < canvas.height + 30; });
+    parts.forEach(function(pt){
+      pt.x += pt.vx; pt.y += pt.vy; pt.vy += pt.g; pt.vx *= 0.985; pt.rot += pt.vr; pt.life -= 0.008;
+      ctx.save(); ctx.translate(pt.x, pt.y); ctx.rotate(pt.rot);
+      ctx.globalAlpha = Math.max(pt.life, 0); ctx.fillStyle = pt.color;
+      if (pt.shape === "heart") { ctx.font = pt.size + 6 + "px serif"; ctx.fillText("❤", -pt.size/2, pt.size/2); }
+      else ctx.fillRect(-pt.size/2, -pt.size/3, pt.size, pt.size * 0.66);
+      ctx.restore();
+    });
+    if (parts.length) { rafId = requestAnimationFrame(tick); }
+    else { rafId = null; ctx.clearRect(0, 0, canvas.width, canvas.height); }
+  }
+  function celebrate(x, y){
+    burst(x, y, 140);
+    setTimeout(function(){ burst(window.innerWidth * 0.2, window.innerHeight * 0.35, 70); }, 180);
+    setTimeout(function(){ burst(window.innerWidth * 0.8, window.innerHeight * 0.35, 70); }, 340);
+  }
+  var btn = document.getElementById("confettiBtn");
+  if (btn) btn.addEventListener("click", function(e){ celebrate(e.clientX, e.clientY); });
+  var fifty = document.querySelector(".fifty");
+  if (fifty) fifty.addEventListener("click", function(e){ burst(e.clientX, e.clientY, 90); });
+
+  /* Welcome burst shortly after opening */
+  setTimeout(function(){ celebrate(window.innerWidth/2, window.innerHeight*0.35); }, 700);
+
+  /* --- Click a photo -> floating hearts --- */
+  document.querySelectorAll(".row .ph, .hero-photo").forEach(function(ph){
+    ph.addEventListener("click", function(e){
+      if (reduced) return;
+      for (var i = 0; i < 5; i++) {
+        var h = document.createElement("span");
+        h.className = "float-heart";
+        h.textContent = ["❤️","💖","🌸"][Math.floor(Math.random()*3)];
+        h.style.left = (e.clientX - 14 + (Math.random()*56 - 28)) + "px";
+        h.style.top = (e.clientY - 14) + "px";
+        h.style.animationDelay = (i * 0.09) + "s";
+        document.body.appendChild(h);
+        (function(el){ setTimeout(function(){ el.remove(); }, 2200); })(h);
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
